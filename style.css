@@ -12,8 +12,8 @@ h2.t{font-size:clamp(32px,4.4vw,56px);line-height:1.2;font-weight:700;letter-spa
 .lead{color:var(--mu);max-width:620px;font-size:16px}
 .grad{background:linear-gradient(100deg,var(--pr2),var(--lm));-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;color:transparent}
 .head{margin-bottom:56px}
-.js .rv{opacity:0;transform:translateY(30px);transition:opacity .8s cubic-bezier(.2,.7,.2,1),transform .8s cubic-bezier(.2,.7,.2,1)}
-.js .rv.on{opacity:1;transform:none}
+.rv{opacity:0;transform:translateY(30px);transition:opacity .8s cubic-bezier(.2,.7,.2,1),transform .8s cubic-bezier(.2,.7,.2,1)}
+.rv.on{opacity:1;transform:none}
 .bar{position:fixed;top:0;right:0;height:3px;width:0;z-index:300;background:linear-gradient(90deg,var(--pr),var(--lm))}
 /* preloader */
 .pre{position:fixed;inset:0;z-index:999;background:var(--bg);display:grid;place-items:center;transition:opacity .5s,visibility .5s;animation:preHide .5s ease 2.4s forwards}
